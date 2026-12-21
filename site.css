@@ -41,3 +41,4 @@ a:focus-visible,button:focus-visible{outline:2px solid #d9bb84;outline-offset:3p
 .cast-strips:hover img{filter:brightness(1.1)}
 @media (max-width:767px){.cast-strips{grid-template-columns:repeat(7,minmax(0,1fr));height:auto}.cast-strips img{height:auto;aspect-ratio:1/3.2}}
 @media (min-width:1024px) and (max-width:1279px){.nav-links{gap:18px}.nav-links a{letter-spacing:.16em}}
+@media (max-width:599px){.hero-programme{flex-direction:column}.hero-programme>span{display:none}}
